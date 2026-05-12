@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dashboard/dist/
+
+# macOS
+.DS_Store
+
+# Models & large artifacts (track only source, not binaries)
+models/
+artifacts/
+
+# Dataset CSVs (large files)
+dataset/*.csv
+dataset/*.7z
+data/raw/
